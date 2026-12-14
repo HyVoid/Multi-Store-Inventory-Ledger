@@ -1,169 +1,186 @@
-# Retail and Maquila Inventory Ledger: Multi-Store Excel Template & Web Tracker
-<img width="1113" height="790" alt="image" src="https://github.com/user-attachments/assets/7b862acf-11a5-487b-a113-bab627c483f0" />
+# Retail and Maquila Inventory Ledger: Multi-Store Inventory, Bulk-to-SKU Breakdown & COGS Excel Template
 
+<img width="1113" height="790" alt="Retail and Maquila Inventory Ledger Dashboard" src="https://github.com/user-attachments/assets/7b862acf-11a5-487b-a113-bab627c483f0" />
 
-<p align="left">
-  <strong>Plug-and-Play Warehouse Inventory Spreadsheet, Bulk-to-SKU Breakdown Tool, and Automated Replenishment Dashboard for Retail, eCommerce, & Apparel Supply Chains — Zero Formula Editing or Coding Required.</strong>
-</p>
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+![Excel: Microsoft 365 | 2021+](https://img.shields.io/badge/Microsoft%20Excel-365%20%7C%202021%2B-217346)
+![Tool: Multi-Store Inventory & COGS Ledger](https://img.shields.io/badge/Tool-Multi--Store%20Inventory%20%26%20COGS%20Ledger-orange)
 
-![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Web%20Browser%20%2B%20Microsoft%20Excel-success)
-![Category](https://img.shields.io/badge/Template-Multi--Store%20Inventory%20%26%20COGS%20Tracker-orange)
-![Skill Level](https://img.shields.io/badge/User%20Level-Beginner%20Friendly%20%7C%20Copy%20%26%20Paste-brightgreen)
+An **event-driven Multi-Store Inventory Management, Maquila Bulk-to-SKU Breakdown, and COGS Valuation Excel Workbook (`.xlsx`)** built for small business owners, retail store managers, apparel and contract-manufacturing (maquila) planners, warehouse supervisors, and eCommerce operations analysts. It connects **bulk supplier receiving**, **maquila production sorting (`Style-Color-Size` SKU matrices)**, **warehouse-to-store transfers**, **POS sales**, and **categorized shrinkage (*merma*)** inside one structured, macro-free spreadsheet—reconstructing real-time warehouse and store balances, inventory asset value, and replenishment priorities from immutable operational logs.
 
-**Retail and Maquila Inventory Ledger is a ready-to-use, multi-store inventory management Excel template (.xlsx) and free browser-based stock control web app designed for small business owners, retail managers, and supply chain beginners.** Built as a no-code ERP and WMS alternative, this automated inventory tracker solves SKU stockouts, phantom inventory discrepancies, garment bulk-to-unit breakdown errors, warehouse shrinkage (merma), and Cost of Goods Sold (COGS) valuation through a simple copy-and-paste workflow. Track every physical stock movement—from supplier bulk receiving and maquila production sorting to omnichannel POS sales and inter-store transfers—without writing a single `VLOOKUP`, `SUMIFS`, or macro.
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/Retail-and-Maquila-Inventory-Ledger/) — Explore a representative event-driven inventory and multi-store KPI workflow in your browser to see how receiving, transfers, sales, and shrinkage roll up into stock balances. This browser trial demonstrates the problem-solving process; it does not include the full offline Excel workbook, multi-location matrix capacity, or permanent local archiving.
 
-**No software installation. No cloud subscription fees. 1-minute copy-and-paste data analysis.**
-
-Validate the automated inventory reconciliation logic instantly in your browser using the free online demo, or download the permanent, offline Microsoft Excel spreadsheet template (backed by a 30-day, no-questions-asked money-back guarantee) to run your daily retail and warehouse operations.
-
-> 🌐 **Try the Free Online Inventory Tool (Instant Browser Sandbox)**  
-> [**Launch the Free Interactive Web-Based Retail Inventory Tracker & Live Multi-Store KPI Dashboard Demo**](https://hyvoid.github.io/Retail-and-Maquila-Inventory-Ledger/)
->
-> 📥 **Get the Automated Offline Excel System (Repeatable Business Database)**  
-> [**Download the Plug-and-Play Multi-Store Inventory Management Excel Template (.xlsx) with Pre-Built Auto-Updating Formulas**](https://www.theseusworkshop.com/l/zllojx?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multistore-retail-maquila-inventory)
-
-
-## Questions, Feedback & Product Updates
-
-This toolkit is designed around practical retail multi-store inventory movements, bulk-to-sku conversion and cogs workflows. Feedback helps identify unclear assumptions, missing scenarios, calculation issues, and improvements to the decision process.
-
-- **Questions & workflow fit:** [Ask about bulk receiving and unit conversion, SKU master mapping, store transfers, POS sales, warehouse balances, shrinkage/merma, cycle-count variances, COGS valuation, or replenishment alerts](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Ideas & improvements:** [Suggest additional movement types, production conversion rules, shrinkage categories, location-level controls, replenishment logic, or inventory reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Report a technical problem:** [Open the Retail-and-Maquila-Inventory-Ledger issue form](https://github.com/HyVoid/Retail-and-Maquila-Inventory-Ledger/issues/new?template=bug-report.yml).
-- **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
-
-Do not post customer receipts, customer identities, employee details, private store addresses, supplier account information, confidential product costs, or raw production exports. Use synthetic SKU codes, store IDs, quantities, and unit costs.
-Use the smallest reproducible example possible. Include the relevant worksheet, input field, date or scenario, and expected versus actual result. Browser demos and spreadsheet previews should be described separately from the downloadable Excel workbook when reporting an environment-specific issue.
+**Use the Excel workbench:** [Get the Retail & Maquila Inventory Ledger Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/zllojx?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multistore-retail-maquila-inventory) — Run recurring multi-store inventory control, bulk-to-unit reconciliation, and COGS valuation locally on your own POS and warehouse exports while keeping commercial data offline.
 
 ---
 
-## What It Helps You Track: Retail Inventory Pain Points vs. Automated Spreadsheet Solutions
+## Browser Demo vs. Excel Workbook at a Glance
 
-Instead of manually overwriting static stock numbers across disconnected sheets—which causes broken formulas, phantom inventory, and costly fulfillment mistakes—this **automated inventory control spreadsheet** reconstructs real-time stock positions from daily operational logs.
+The **Browser Demo** (hosted via GitHub Pages) is a lightweight trial experience that demonstrates how an event-driven inventory ledger tracks stock movements across a central warehouse and retail branches before you adopt the spreadsheet. The **Excel Workbook (`.xlsx`)** is the complete offline operational tool separating master parameters, five operational event logs, dynamic warehouse and store array engines, and an executive KPI dashboard.
 
-| High-Frequency Tracking Module | Common Retail & Warehouse Pain Point | Automated Excel Ledger Solution | Actionable KPIs & Metrics Generated |
-| :--- | :--- | :--- | :--- |
-| **Central Warehouse Stock Control** | Unclear usable inventory after bulk unpacking, internal store transfers, and unrecorded warehouse damage. | Automatically deducts outbound store shipments and logged waste from bulk receiving logs in real time. | Net Available Warehouse Stock, Pallets-to-Units Conversion Rate, Inbound Receiving Volume. |
-| **Multi-Store & POS Inventory Tracking** | Blindness to exact SKU counts sitting on shelves across different physical retail branches or pop-up shops. | Consolidates multi-location stock movements into a single matrix without adding separate tabs per store. | Store-Level On-Hand Units, Inter-Store Transfer Balances, Regional Stock Distribution. |
-| **Cost of Goods Sold (COGS) & Inventory Valuation** | Guessing inventory dollar value at month-end because unit costs and physical stock counts live in separate files. | Locks standard unit costs in the SKU Master Table and multiplies real-time stock levels automatically. | Total Inventory Asset Value ($), Real-Time COGS, Gross Margin per Product Line. |
-| **Shrinkage, Waste (Merma) & Cycle Count Variance** | Discovering massive missing stock only during chaotic month-end or year-end physical inventory counts. | Categorizes inventory loss by root cause (production defects, transit damage, retail theft) as events occur. | Shrinkage Rate (%), Financial Loss by Cause ($), Cycle Count Variance Audit Trail. |
-| **SKU Sales Velocity & Dead Stock Detection** | Reordering slow-moving items while high-margin bestsellers run out of stock during peak shopping seasons. | Compares POS sales depletion speed against remaining store and warehouse stock in one visual view. | Fast-Moving Winner Ranking, Dead Stock Holding Cost, Sell-Through Rate (%). |
-| **Safety Stock Alerts & Reorder Point Planning** | Issuing panic purchase orders (POs) to suppliers when central warehouse stock looks low on paper. | Evaluates combined warehouse and retail store balances against minimum safety thresholds before alerting. | Low-Stock Reorder Triggers, Overstock Warnings, Cross-Store Redistribution Recommendations. |
+| Capability / Component | Browser Demo (Trial Experience) | Excel Workbook (`.xlsx`) |
+| :--- | :---: | :---: |
+| **Best For** | Exploring event-driven inventory tracking and multi-store KPIs with sample records | Running ongoing daily receiving, maquila breakdown, store transfers, and COGS tracking locally |
+| **Access & Format** | Free browser walkthrough (no installation or account required) | Local Microsoft Excel `.xlsx` workbook (available via [Theseus Workshop](https://www.theseusworkshop.com/l/zllojx?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multistore-retail-maquila-inventory)) |
+| **Privacy & Offline Use** | Runs in a web browser; use synthetic test figures only | Runs fully offline on your local drive; unit costs, POS exports, and store balances stay in your own files |
+| **Save & Permanent Operational Archive** | Session-based trial only | Save unlimited local records and preserve an immutable transaction audit trail across periods |
+| **Centralized Parameters & SKU Master** | Representative sample items | Dedicated `Parameters` setup defining warehouses, store IDs, waste reasons, `Style-Color-Size` SKUs, and standard unit costs |
+| **Five Event-Driven Operational Logs** | Simplified preview | Structured intake tables for Bulk Receiving, Production & SKU Breakdown, Shrinkage (*Merma*), Store Transfers, and POS Sales |
+| **Dynamic Multi-Store Matrix Expansion** | Fixed sample branches | Automatic cross-tabulation (`UNIQUE`, `FILTER`, `TRANSPOSE`) expanding as new stores or SKUs are added—no extra tabs per branch |
+| **Real-Time COGS & Inventory Valuation** | Basic summary view | Links `XLOOKUP()` standard unit costs directly to live stock movements for total asset value and COGS |
+| **Cross-Store Safety Stock & Rebalance View** | Representative alert preview | Evaluates combined central warehouse and branch balances to distinguish transfer opportunities from true supplier PO needs |
+| **Formula Transparency & Macro-Free Design** | Fixed web interface | Inspectable native modern Excel formulas (`XLOOKUP`, `UNIQUE`, `FILTER`, `TRANSPOSE`, `SUMIFS`); zero VBA macros |
 
----
-
-## Who This Is For: Target Job Roles & Ready-to-Use Spreadsheet Templates
-
-This system is built for operators who need an **immediate, plug-and-play Excel inventory solution** to manage centralized warehouses and decentralized retail stores using standard CSV data exports—without paying tens of thousands of dollars for rigid enterprise ERP software.
-
-* 🛍️ **Retail Store Manager + Multi-Location Stock Transfer Template:** Stop issuing blind supplier purchase orders when central warehouse shelves look empty. Use the cross-store inventory matrix to spot slow-moving stock in Branch A and transfer it to high-demand Branch B.
-* 🏭 **Apparel & Maquila Production Planner + Bulk-to-SKU Matrix Breakdown Spreadsheet:** Track the exact conversion of bulk raw shipments (pallets, master cartons, fabric rolls) into individual sellable retail units across a **Style-Color-Size SKU matrix**.
-* 📦 **Warehouse Supervisor + Physical Cycle Count & Shrinkage Tracking Log:** Replace messy clipboard tallies with a structured digital audit log that tracks damaged goods, supplier short-shipments, and internal warehouse waste (*merma*) daily.
-* 📊 **eCommerce & Shopify Operations Analyst + POS CSV Data Reconciliation Dashboard:** Copy and paste raw sales exports from Shopify, Square, Lightspeed, or legacy POS systems directly into pre-mapped transaction tables for instant daily KPI reporting.
-* 🏪 **Small Business Owner + No-Code Lightweight ERP & WMS Excel Alternative:** Gain enterprise-grade visibility over multi-store inventory routing, product profitability, and cash flow tied up in stock—with zero IT setup, zero coding, and zero monthly SaaS fees.
-
-*(Note: This Excel workbook is designed for rapid operational decision-making and offline data ownership; it is not intended to replace high-frequency enterprise databases requiring live hardware barcode-gun API locking.)*
+*Note: Current pricing, licensing, and delivery details for the Excel workbook are listed on the [official product page](https://www.theseusworkshop.com/l/zllojx?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multistore-retail-maquila-inventory).*
 
 ---
 
-## Best-Fit Operational Scenarios: Solving Beginner & Peak-Season Supply Chain Bottlenecks
+## What It Helps You Track
 
-Whether you are launching your second retail storefront or drowning in manual spreadsheets during Q4 holiday sales, this **downloadable inventory ledger** eliminates data entry bottlenecks for non-technical users:
+Manually overwriting static stock numbers across disconnected sheets erases transaction history and hides where inventory went. This ledger reconstructs stock positions from daily operational events across six core dimensions:
 
-1. **First-Time Multi-Store Expansion (Scaling from 1 to 10+ Locations):** You outgrew a basic single-column stock list, and linking separate Excel tabs for each new retail store keeps breaking your formulas.
-2. **Garment, Footwear & Contract Manufacturing (Maquila Bulk Unpacking):** You receive inventory in bulk lots or boxes, re-label or assemble items in-house, and need an accurate way to reconcile bulk inbound shipments against individual retail SKU sales.
-3. **Peak-Season Busyness & Urgent Decision Making:** During high-volume sales periods (Black Friday, seasonal promotions, wholesale market weeks), you cannot afford to spend 5 hours fixing broken spreadsheet cells—you need a **1-minute copy-paste inventory analyzer** so you can focus on sales and customer fulfillment.
-4. **Zero-Formula Beginner Inventory Management:** You know your products and customers inside out, but you are not an Excel wizard. You need a pre-engineered template where the business math, SKU matching, and dashboard charts update automatically the moment you paste your numbers.
-
----
-
-## Quick Start Workflow: 1-Minute Copy-Paste Inventory Analysis Tutorial (Zero Formula Editing)
-
-Behind the scenes, multi-location supply chain reconciliation and weighted inventory valuation involve complex business math. **However, you do not need to learn supply chain formulas or Excel programming to use this tool.** 
-
-All automatic SKU-matching rules, dynamic array lookups, and KPI aggregation formulas are already pre-built inside the workbook. **You do not even need to double-click the cell corner to drag or copy formulas down.** Simply paste your raw data, and the template calculates everything in one click.
-
-### Step 1: Set Up Your SKU Master List & Store Locations (One-Time Configuration)
-Open the **Parameters** tab to define your business footprint. Type or paste your warehouse names, retail store locations, custom waste/shrinkage reasons, SKU product codes, and standard unit costs.
-* **Beginner Action:** Fill this out once during initial setup; only add new rows when you launch new products or open a new store.
-
-### Step 2: Copy & Paste Daily POS Sales, Receiving, and Transfer Data
-Open your existing Shopify export, POS sales report, or warehouse receiving log. Copy the raw rows and paste them directly into the corresponding **Event Input Tables** (Receiving, Production Breakdown, Store Transfers, POS Sales, and Shrinkage Logs).
-* **Beginner Action:** Pure copy-and-paste execution. **Zero manual formula dragging, zero cell formatting, and zero VLOOKUP debugging required.**
-
-### Step 3: Get Instant 1-Minute Business Analysis & Replenishment Decisions
-Switch to the **Automated Inventory Engine** or **Executive Visual Dashboard**. Within 1 minute, the template transforms raw transaction rows into clear decision priorities:
-* Exactly which SKUs are about to stock out at specific retail stores.
-* Which overstocked store can transfer units to cover another store's shortage.
-* How much cash is currently locked inside dead stock or lost to warehouse shrinkage.
-
-### Step 4: Save Locally & Repeat for Ongoing Peak-Season Operations
-Use the [Free Web-Based Inventory Tracker Demo](https://hyvoid.github.io/Retail-and-Maquila-Inventory-Ledger/) right now to test how event-driven tracking works with sample data. Once you see how quickly it organizes your numbers, upgrade to the repeatable offline Excel workbook.
-
-> 🚀 **Become a 1-Minute Inventory Analysis Expert Today:**  
-> Stop wasting hours fighting broken spreadsheets during your busiest sales weeks. [**Download the Automated Multi-Store Inventory Management Excel Template (.xlsx)**](https://www.theseusworkshop.com/l/zllojx?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multistore-retail-maquila-inventory), paste your own store data locally, and get instant, error-free replenishment and cash-flow decisions in under 60 seconds.
-
----
-
-## The Business Logic & Methodology: Eliminating Costly Inventory Blind Spots for Beginners
-
-Most small and mid-sized retail businesses believe they have a *stock counting problem* when they actually have a **spreadsheet architecture problem**. 
-
-If you manage inventory by typing a new number over yesterday's stock balance, you erase history. When the warehouse sheet says 50 units, the store sheet says 12 units, and the physical shelf has 8 units, you have no way to trace where the missing 4 units went. You end up spending more time auditing spreadsheet errors than running your business.
-
-This template solves that problem permanently using an **Event-Driven Inventory Ledger Methodology**—the exact same accounting architecture used by Fortune 500 ERP systems, simplified into a beginner-friendly Excel workbook. Every physical action (receiving a box, unpacking units, transferring to a store, making a sale, or logging a damaged item) is recorded as a permanent, timestamped row. Your current stock balance is **automatically calculated from the sum of these real events**.
-
-### Three Hidden Business Blind Spots This Template Exposes Immediately
-
-1. **Blind Spot #1: The Multi-Store Replenishment Trap (Wasted Working Capital)**
-   * **The Objective Reality:** In traditional spreadsheets, a buyer sees that `SKU MD-01` has only **18 units left** in the central warehouse and immediately sends cash to a supplier to manufacture 500 more units.
-   * **What the Ledger Reveals:** By tracking cross-network events, the dashboard shows that 60 units were shipped to regional retail stores yesterday, and **42 units are still sitting unsold on store shelves**.
-   * **Direct Financial Impact:** Company-wide inventory is completely healthy (60 total units available). Instead of tying up thousands of dollars of cash flow in unnecessary supplier reorders and warehouse storage fees, you simply transfer slow-moving units between stores to fulfill demand for free.
-2. **Blind Spot #2: Unrecorded Bulk-to-Unit Breakdown Loss (Silent Margin Erosion)**
-   * **The Objective Reality:** In apparel, maquila, and wholesale distribution, goods arrive in bulk (e.g., 10 master cartons expected to yield 1,000 individual retail units). During unpacking and sorting by size and color, 35 units are found defective or missing, but staff only type the final "965 units" into the stock sheet.
-   * **Direct Financial Impact:** That 3.5% supplier short-shipment or production defect disappears without a trace, silently inflating your Cost of Goods Sold (COGS) and reducing your net profit margin. This ledger forces bulk input and individual SKU output to reconcile, giving you hard data to claim supplier credits.
-3. **Blind Spot #3: Mixing Up Shrinkage with Real Customer Demand (Flawed Reordering)**
-   * **The Objective Reality:** When businesses overwrite stock balances after a physical count, stolen or damaged items look identical to sold items on paper.
-   * **Direct Financial Impact:** If 20 units were stolen or crushed in transit, a basic spreadsheet assumes customers bought them—tricking you into reordering *more* of a high-loss product. Separating **POS Sales Velocity** from **Categorized Shrinkage (Merma)** protects your purchasing budget from restocking unprofitable items.
-
----
-
-## Feature Comparison: Manual Excel Spreadsheets vs. Automated Event-Driven Inventory Ledger
-
-| Core Supply Chain Operation | Traditional Manual Stock Spreadsheets | Automated Event-Driven Inventory Excel Template |
+| User Question / Retail & Warehouse Pain Point | What the Workbook Handles | Result or Decision Supported |
 | :--- | :--- | :--- |
-| **SKU Balance Reconciliation & Audit Trail** | Manual cell overwrites destroy historical records; `#REF!` and `VLOOKUP` errors make phantom stock impossible to trace. | Every inbound, outbound, and transfer entry is preserved as an immutable transaction log for 100% audit accuracy. |
-| **Multi-Store Reorder Point & PO Decisions** | Purchasing relies solely on isolated central warehouse counts, causing chronic retail overstock and frozen cash flow. | Evaluates combined central warehouse stock + decentralized retail branch inventory before triggering supplier PO alerts. |
-| **Warehouse Shrinkage (Merma) & Cycle Counts** | Theft, transit damage, and factory defects remain hidden until chaotic month-end or year-end physical inventory counts. | Logs waste continuously by operational root cause (damage, defect, theft) with real-time financial loss valuation. |
-| **Adding New Retail Store Locations** | Opening a new store requires duplicating worksheet tabs and manually rewriting complex cross-sheet formulas. | New POS store locations entered in the Parameters tab automatically populate into the multi-store matrix—zero formula edits. |
-| **COGS Valuation & Gross Margin Tracking** | Physical stock counts and financial unit costs live in disconnected files, delaying financial reporting by weeks. | SKU master unit costs are dynamically linked to live stock movements, calculating real-time inventory asset value and COGS. |
-| **Daily Data Entry Workload for Beginners** | Requires advanced Excel skills, manual formula dragging, and constant debugging during peak sales seasons. | Built with auto-expanding tables and pre-set formulas; paste raw POS/CSV data and get updated charts in 1 minute. |
+| **How much usable stock actually sits in our central warehouse?** | Nets bulk receiving and production breakdown outputs against outbound store transfers and logged waste in real time. | Exposes **Net Available Warehouse Stock**, inbound receiving volume, and bulk-to-unit conversion accuracy. |
+| **How many units of each SKU are sitting across every retail branch?** | Aggregates transfers, sales, and store-level events into a dynamic multi-store matrix (`UNIQUE` / `TRANSPOSE` / `SUMIFS`) without adding separate tabs per store. | Delivers **Store-Level On-Hand Units**, inter-store transfer balances, and regional stock distribution in one view. |
+| **How do we reconcile bulk maquila cartons into individual `Style-Color-Size` SKUs?** | Generates standardized composite SKU keys (`Model-Color-Size`) and ties bulk receiving estimates (`Box Qty` $\times$ `Pieces per Box`) to sorted production outputs. | Isolates bulk unpacking variances, supplier short-shipments, and maquila production defects before they vanish into inventory totals. |
+| **What is our real-time inventory asset value and COGS?** | Locks standard unit costs in the SKU master table and binds them dynamically to movement and balance engines via `XLOOKUP()`. | Calculates **Total Inventory Asset Value**, **Real-Time COGS**, and gross margin visibility without waiting for month-end manual valuation. |
+| **Where are we losing stock to theft, damage, or production waste (*merma*)?** | Records inventory loss continuously in a dedicated shrinkage log categorized by operational root cause (production defects, transit damage, retail theft). | Tracks **Shrinkage Rate (%)**, financial loss by cause, and cycle-count variance separately from real customer sales. |
+| **Should we order more from suppliers or transfer stock between branches?** | Compares combined warehouse plus retail store balances and POS sell-through speed against safety-stock thresholds. | Surfaces **Low-Stock Reorder Triggers**, **Overstock / Dead Stock** exposure, and **Cross-Store Redistribution** opportunities before issuing new POs. |
 
 ---
 
-## About Theseus Workshop: Plug-and-Play Business Analytics & Decision-Support Templates
+## Quick Start Workflow
 
-**Theseus Workshop** builds institutional-grade, zero-code business analytics tools, automated financial models, and plug-and-play Microsoft Excel operational templates for small business owners, eCommerce operators, and supply chain managers. 
+Data flows strictly in one direction—**Configuration -> Operational Events -> Dynamic Calculation Engines -> Management Dashboard**—so you can maintain multi-store control in four steps:
 
-Our mission is to strip away the complexity of enterprise software and complex data science—turning advanced operational methodologies into **1-minute copy-and-paste spreadsheets** that anyone can use to make faster, more profitable business decisions.
+### Step 1: Configure Master Parameters, Stores & SKU Unit Costs (`Parameters`)
 
-* 🛒 **Explore All Business & Supply Chain Templates:** [**Visit the Official Theseus Workshop Store for Plug-and-Play Excel Dashboards & Decision Support Tools**](https://www.theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=about-section-main-store)
-* 📦 **Get This Multi-Store Inventory System:** [**Download the Retail & Maquila Inventory Management Excel Ledger (.xlsx) on Theseus Workshop**](https://www.theseusworkshop.com/l/zllojx?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multistore-retail-maquila-inventory)
-* 🖥️ **Test in Browser First:** [**Open the Free Interactive Web-Based Inventory Tracker Demo**](https://hyvoid.github.io/Retail-and-Maquila-Inventory-Ledger/)
+During one-time setup, enter your central warehouse and retail store IDs, custom shrinkage (*merma*) categories, product models/colors/sizes (forming standardized `Model-Color-Size` SKU keys), standard unit costs, and safety-stock thresholds. Whenever you launch a new SKU or open a new store, simply append it to the master tables.
+
+### Step 2: Log or Paste Operational Events (`Event Input Tables`)
+
+Paste raw POS sales exports (e.g., Shopify, Square, Lightspeed, or legacy POS CSVs) and record daily warehouse activity into the five structured event tables:
+
+1. **Bulk Receiving Log** (inbound boxes/cartons and pieces per box)
+2. **Production & SKU Breakdown** (sorting bulk lots into sellable `Style-Color-Size` SKUs)
+3. **Shrinkage & Waste (*Merma*)** (categorized production defects, transit damage, or loss)
+4. **Warehouse-to-Store Transfers** (outbound shipments moving stock to branches)
+5. **POS Sales & Fulfillment** (actual unit sales by store and SKU)
+
+### Step 3: Review Dynamic Stock Balances, Matrix & Executive KPIs (`Calculation Engines` & `Dashboard`)
+
+With Excel calculation set to **Automatic**, inspect the calculated layers:
+
+* **Warehouse Inventory Array Engine & Retail Store Matrix Engine:** Verify live SKU balances across the central warehouse and every active branch.
+* **Management Dashboard:** Review automated KPI cards, safety-stock and inventory health flags, fast-moving vs. slow-moving sell-through rankings, categorized shrinkage loss, and total financial valuation / COGS.
+
+### Step 4: Act on Rebalancing or Reordering & Archive Locally
+
+Use the cross-store view to transfer slow-moving units from overstocked branches to high-demand stores before sending cash to suppliers for new POs, and save dated local copies of the workbook to maintain an auditable operational archive.
+
+> **Browser Demo vs. Full Excel Scope:** You can test a simplified version of Steps 2–3 with sample data in the [Interactive Browser Trial Experience](https://hyvoid.github.io/Retail-and-Maquila-Inventory-Ledger/). Maintaining your own master SKU/store directory, pasting ongoing POS and warehouse logs, expanding the multi-store matrix dynamically, and archiving offline operational history require the [Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/zllojx?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multistore-retail-maquila-inventory).
+
+---
+
+## The Business Logic & Methodology
+
+### The Industry Logic Behind Event-Driven Retail & Maquila Ledgers (and 4 Costly Blind Spots)
+
+> **Core Principle:** Inventory accuracy cannot be maintained by typing new numbers over yesterday's stock counts. Reliable stock control requires recording every physical movement as an **immutable operational event** so warehouse balances, store inventories, shrinkage, and COGS reconcile mathematically from the same transaction history.
+
+Growing retail and apparel businesses repeatedly encounter four costly blind spots when managing stock in conventional overwrite spreadsheets:
+
+#### 1. The "Cell Overwrite" Blind Spot (Erasing Audit History)
+
+* **What happens in practice:** Staff update a stock sheet by typing `8` over yesterday's `12` whenever a physical shelf count disagrees with the spreadsheet.
+* **Why the common approach fails:** Overwriting balances destroys the movement trail—making it impossible to tell whether the missing 4 units were sold, transferred to another store, damaged in transit, or stolen.
+* **The consequence:** Phantom inventory persists cycle after cycle, and managers lose trust in spreadsheet numbers.
+* **How this workbook addresses it:** Every physical event (receiving, breakdown, transfer, sale, waste) is appended as its own timestamped row, and balances are computed dynamically via `SUMIFS()` from the event ledger.
+
+#### 2. The "Multi-Store Replenishment" Blind Spot (Wasted Working Capital)
+
+* **What happens in practice:** *Illustrative example:* A buyer checks the central warehouse tab, sees `SKU MD-01` has only **18 units left**, and immediately places a 500-unit supplier reorder.
+* **Why the common approach fails:** Evaluating central warehouse stock in isolation ignores units already sitting on branch shelves. In this illustrative case, 60 units were transferred out yesterday and **42 units remain unsold across retail stores**—meaning company-wide inventory is actually **60 units** ($18 + 42 = 60$).
+* **The consequence:** Cash gets locked into redundant supplier POs and excess storage while overstocked branches sit untouched.
+* **How this workbook addresses it:** The **Retail Store Matrix Engine** consolidates central warehouse and branch balances side by side so managers spot inter-store transfer opportunities before committing new purchasing cash.
+
+#### 3. The "Silent Bulk-to-SKU Breakdown Loss" Blind Spot (*Merma* Erosion)
+
+* **What happens in practice:** *Illustrative example:* An apparel or maquila operation receives **10 master cartons** expected to yield **1,000 retail units**. During unpacking and sorting by size and color, **35 units** are found defective or short-shipped, and staff simply type `965` into the finished-goods sheet.
+* **Why the common approach fails:** Recording only net usable output hides the $3.5\%$ receiving/production shortfall instead of reconciling bulk input against individual SKU output.
+* **The consequence:** Unclaimed supplier credits and recurring factory defects silently inflate effective COGS and erode net margin.
+* **How this workbook addresses it:** Separating **Bulk Receiving** (`Box Qty` $\times$ `Pieces per Box`), **Production & SKU Breakdown**, and **Shrinkage & Waste (*Merma*)** exposes breakdown variances explicitly for supplier claims and quality control.
+
+#### 4. The "Shrinkage Disguised as Sales" Blind Spot (Flawed Reordering)
+
+* **What happens in practice:** *Illustrative example:* Twenty units are crushed in transit or lost to store theft, and a physical count adjusts the stock balance downward by 20 units.
+* **Why the common approach fails:** In a balance-overwrite spreadsheet, any unexplained drop in inventory looks identical to customer depletion.
+* **The consequence:** Planners mistake high-shrinkage items for fast-moving bestsellers and spend purchasing capital restocking high-loss SKUs.
+* **How this workbook addresses it:** Separating **POS Sales & Fulfillment** from categorized **Shrinkage & Waste (*Merma*)** ensures replenishment triggers reflect genuine customer velocity rather than theft or damage.
+
+### Why Understanding Event-Driven Inventory Is Easy — But Applying It Yourself Breaks Down
+
+Conceptually, $\text{Ending Stock} = \text{Production/Receipts} - \text{Transfers} - \text{Waste} - \text{Sales}$ is simple arithmetic. Maintaining that logic across multiple retail branches and `Style-Color-Size` matrices inside a homemade spreadsheet breaks down because six operational variables constantly interact:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Adding New Retail Branches** | Opening Store #4 or a seasonal pop-up forces duplicating worksheet tabs and manually editing cross-sheet `SUM` formulas, introducing `#REF!` breaks. | Uses `UNIQUE()`, `FILTER()`, and `TRANSPOSE()` to expand the **Retail Store Matrix Engine** automatically whenever a new store ID is added in `Parameters`. |
+| **Style-Color-Size SKU Consistency** | Typing inconsistent product names (`Red-M` vs. `RED_Med`) splits one physical item across multiple rows and breaks lookup totals. | Generates standardized primary SKU keys (`Model & "-" & Color & "-" & Size`) and enforces foreign-key validation against `Parameters` / Master Data. |
+| **Reconciling Bulk Cartons vs. Unit SKUs** | Mixing carton counts and individual retail units in the same ledger creates severe quantity distortions during maquila unpacking. | Separates **Bulk Receiving** (`Box Qty` $\times$ `Pieces per Box`) from **Production & SKU Breakdown** before units flow into warehouse availability. |
+| **Separating Shrinkage from Sales Velocity** | Lumping damaged or stolen units into manual inventory adjustments inflates apparent sell-through rates and skews reorder alerts. | Logs waste in its own categorized event table (`Shrinkage & Waste (Merma)`) so sales velocity and loss valuation stay cleanly separated. |
+| **Negative Stock & Typo Prevention** | Entering negative sales quantities or unregistered store/waste codes silently reverses stock math or drops records from `SUMIFS` summaries. | Restricts transfer and sales quantities to positive integers and enforces master-table validation on SKUs, Store IDs, and Waste Types. |
+| **Linking Live Physical Stock to COGS Valuation** | Keeping standard unit costs in a separate finance sheet causes month-end valuation delays whenever stock balances move. | Binds standard unit costs dynamically via `XLOOKUP()` to live transaction and balance engines to output real-time inventory value and COGS. |
+
+### Everyday DIY Spreadsheets vs. This Workbook
+
+An organized operator can track a single small storeroom in a basic spreadsheet. Once bulk maquila breakdown, multiple retail branches, and shrinkage auditing enter the picture, the practical differences become clear:
+
+| Real-World Challenge | Common DIY / Manual Stock Spreadsheet | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Tracking Stock History & Variances** | Overwriting cell balances erases movement history and turns cycle-count discrepancies into guesswork. | Preserves every receiving, breakdown, transfer, sale, and waste entry as an auditable event row driving calculated balances. |
+| **Scaling Across Retail Locations** | Adding a new branch means duplicating tabs and manually repairing cross-sheet summary links. | Expands the multi-store SKU matrix dynamically from `Parameters` using native modern Excel array functions. |
+| **Evaluating Multi-Store Reorder Needs** | Buyers reorder from central warehouse balances alone while excess units sit unsold in other branches. | Displays central warehouse stock alongside branch-by-branch shelf counts to surface transfer opportunities before external POs. |
+| **Valuation, Shrinkage & Routine Reporting** | Reconciling POS CSVs, waste tallies, and unit-cost sheets takes hours of manual cleanup at month-end. | Connects operational event tables directly to COGS valuation, shrinkage tracking, and the Management Dashboard—while leaving physical counts, supplier claims, and purchasing approvals under your team's control. |
+
+---
+
+## Who Uses It & Supported Scenarios
+
+### Intended Users
+
+* **Retail Store Managers & Multi-Branch Operators:** Monitor shelf counts across branches in one matrix and rebalance slow-moving stock between stores before ordering more inventory.
+* **Apparel, Footwear & Maquila Production Planners:** Track bulk receiving (cartons, lots, rolls) through sorting and assembly into individual `Style-Color-Size` sellable SKUs while capturing breakdown waste (*merma*).
+* **Warehouse Supervisors:** Replace ad-hoc clipboard tallies with a structured operational log tracking inbound receipts, outbound transfers, cycle-count variances, and categorized damage/loss.
+* **eCommerce & POS Operations Analysts:** Paste CSV sales exports from Shopify, Square, Lightspeed, or legacy POS systems into standardized event tables for ongoing KPI and sell-through tracking.
+* **Small Business Owners:** Gain structured visibility over multi-store stock routing, inventory asset value, and COGS inside Microsoft Excel without adopting heavyweight ERP software.
+
+### Supported Scenarios
+
+* **Multi-Store Expansion (1 to 10+ Locations):** Scaling beyond a single storeroom without multiplying fragile store-specific worksheet tabs.
+* **Garment, Footwear & Maquila Bulk Unpacking:** Reconciling bulk inbound shipments and contract-manufacturing sorting yields against retail SKU sales.
+* **Peak-Season Inventory Monitoring:** Tracking fast-moving winners, low-stock alerts, and branch transfer options quickly during high-volume promotional periods.
+* **Continuous Shrinkage (*Merma*) Control:** Tracking production defects, transit damage, and store loss by root cause alongside their dollar impact.
+
+### Scope Boundaries & Limitations
+
+This workbook is an **offline event-driven inventory ledger, multi-store matrix, and COGS decision-support workbook** in Microsoft Excel. Out of the box, it is **not** intended as:
+
+* A live enterprise database or Warehouse Management System (WMS) supporting real-time hardware barcode-gun API locking or concurrent multi-terminal POS checkout syncing.
+* A statutory general ledger (GL), tax accounting suite, or FIFO/LIFO lot-level serial-number valuation sub-ledger (valuation uses standard unit costs maintained in the SKU master table).
+* A live API connector to Shopify, Square, or Lightspeed (POS sales and warehouse logs are entered or pasted periodically into the event tables).
+* **Excel Version Requirement:** Uses modern Excel dynamic-array functions (`XLOOKUP()`, `UNIQUE()`, `FILTER()`, `TRANSPOSE()`, `SUMIFS()`). Requires **Microsoft 365** or **Excel 2021+ / Excel 2024** (desktop or Excel for the Web); Excel 2016, Excel 2019, and earlier versions without dynamic-array support are not compatible.
 
 ---
 
 ## Technical Details
 
 <details>
-<summary><strong>For Data Analysts, Excel Practitioners, and Supply Chain Architects</strong></summary>
-
----
+<summary><strong>For technical reviewers, Excel practitioners, and supply chain analysts</strong></summary>
 
 ### Ledger Data Architecture
 
-The template enforces strict separation between data entry (inputs) and inventory calculation (outputs). 
+The workbook enforces strict separation between master configuration, operational event inputs, dynamic calculation engines, and management reporting. Data flows strictly in one direction: **Configuration -> Business Events -> Inventory Engines -> Dashboard**.
 
 ```text
 Parameters & Product Master Data
@@ -172,64 +189,106 @@ Parameters & Product Master Data
 ──────────────────────────────────────
 Operational Event Data Ingestion
 ──────────────────────────────────────
-Bulk Receiving Log
-Production & SKU Breakdown
-Shrinkage & Waste (Merma)
-Warehouse to Store Transfers
-POS Sales & Fulfillment
+  • Bulk Receiving Log
+  • Production & SKU Breakdown
+  • Shrinkage & Waste (Merma)
+  • Warehouse-to-Store Transfers
+  • POS Sales & Fulfillment
         │
         ▼
 ──────────────────────────────────────
 Dynamic Calculation Engines
 ──────────────────────────────────────
-Warehouse Inventory Array Engine
-Retail Store Matrix Engine
+  • Warehouse Inventory Array Engine
+  • Retail Store Matrix Engine
         │
         ▼
 ──────────────────────────────────────
 Management Dashboard UI
 ──────────────────────────────────────
-Automated KPI Cards
-Safety Stock & Inventory Health
-Omnichannel Sales Performance
-Financial Valuation & COGS
-
+  • Automated KPI Cards
+  • Safety Stock & Inventory Health
+  • Omnichannel Sales Performance
+  • Financial Valuation & COGS
 ```
 
-Data flows strictly in one direction: **Configuration → Business Events → Inventory Engine → Dashboard**.
+### Browser Trial Architecture vs. Excel Workbook
 
-### Technical Formula Reference (Excel Engine)
+The GitHub Pages trial (`https://hyvoid.github.io/Retail-and-Maquila-Inventory-Ledger/`) provides a client-side interactive demonstration of the event-driven inventory ledger and multi-store KPI view on sample records. It does not replicate the full Excel workbook's master-data tables, dynamic `UNIQUE`/`FILTER`/`TRANSPOSE` store matrix expansion, ongoing POS CSV ingestion, or permanent offline `.xlsx` archiving.
 
-* **SKU Generation:** `Model & "-" & Color & "-" & Size` (Creates unique primary keys)
-* **Cost Retrieval:** `XLOOKUP()` (Binds standard cost to transaction data)
-* **Receiving Estimation:** `Box Qty × Pieces per Box`
+### Formula Reference (Excel Engine)
 
-* **Dynamic SKU & Store Lists:** Utilizes `UNIQUE()` and `FILTER()` to automatically expand the tracking matrix as new products or stores are introduced.
-* **Cross-Tabulation Matrix:** Utilizes `TRANSPOSE()` to pivot stores against SKUs.
-* **Event Aggregation:** Uses robust `SUMIFS()` logic to calculate combinations of `Production - Transfers - Waste - Sales` across specific location/SKU intersections.
+* **Standardized SKU Generation:** `Model & "-" & Color & "-" & Size` (generates consistent unique primary keys across apparel/retail matrices)
+* **Standard Cost Binding:** `XLOOKUP()` (links standard unit cost from the master table directly to transactions and balances)
+* **Bulk Receiving Estimation:** `Box Qty * Pieces per Box` (establishes expected unit yield prior to maquila sorting and breakdown)
+* **Dynamic SKU & Store Lists:** `UNIQUE()` and `FILTER()` (expands tracking matrices automatically whenever new products or store locations are added in `Parameters`)
+* **Multi-Store Cross-Tabulation:** `TRANSPOSE()` (pivots active retail store locations dynamically across columns against active SKUs)
+* **Event-Driven Balance Aggregation:** `SUMIFS()` (reconstructs stock balances dynamically across specific location/SKU intersections from `Production/Receipts - Transfers - Waste - Sales`)
 
-* **Foreign Key Enforcement:** SKUs, Store IDs, and Waste Types must exist in the Parameters/Master Data, preventing fatal typo-driven inventory errors.
-* **Data Type Rules:** Transfer and Sales quantities are restricted to positive integers to prevent mathematical logic breaks (e.g., negative physical stock).
+### Input Validation & Data Integrity Rules
+
+* **Foreign Key Enforcement:** SKUs, Store IDs, and Waste/Shrinkage Types entered in operational event logs must match registered entries in `Parameters` / Master Data to prevent silent typo-driven reconciliation errors.
+* **Quantity & Data Type Controls:** Transfer and POS Sales quantities are restricted to positive integers to prevent inverted sign logic and unintended negative stock math.
+* **Dynamic-Array Spill Hygiene:** Keep calculated output ranges in the Warehouse Inventory Array Engine and Retail Store Matrix Engine clear of manual edits so dynamic arrays expand without `#SPILL!` errors.
+
+### Software Compatibility Note
+
+Because the workbook relies on modern Excel dynamic-array functions (`XLOOKUP`, `UNIQUE`, `FILTER`, `TRANSPOSE`, `SUMIFS`), **Microsoft 365** or **Excel 2021+ / Excel 2024** (desktop or Excel for the Web) is required. Legacy versions without dynamic-array support (Excel 2016, Excel 2019, and earlier) are not compatible. No VBA macros or external add-ins are required.
 
 </details>
 
 ---
 
-## Explore More Supply Chain & Financial Frameworks
+## Questions, Feedback & Ongoing Product Updates
 
-If you found this operational template valuable, explore my other decision-support toolkits designed for operators and analysts:
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below:
 
-* **[MULTI-NODE-INVENTORY-RECONCILIATION](https://github.com/HyVoid/MULTI-NODE-INVENTORY-RECONCILIATION)** — Why do locations disagree on inventory positions? — Reconcile inventory records across multiple operating nodes to identify discrepancies.
-* **[inventory-planning-reorder-point-excel](https://github.com/HyVoid/inventory-planning-reorder-point-excel)** — What purchasing decision should be made today given demand trends lead times and cash constraints? — Forecast inventory requirements by combining demand signals lead-time risk purchasing recommendations and working capital exposure.
-* **[Retail-SKU-Concentration-Assortment-Diagnostic-Console](https://github.com/HyVoid/Retail-SKU-Concentration-Assortment-Diagnostic-Console)** — Which products dominate inventory risk or dilute assortment quality? — Identify SKU concentration risk and assortment efficiency across retail product catalogs.
-* **[Universal-3D-Cargo-Loading-Optimization-Simulator](https://github.com/HyVoid/Universal-3D-Cargo-Loading-Optimization-Simulator)** — How should cargo be loaded to reduce wasted space and operational friction? — Simulate 3D cargo loading configurations to maximize container capacity and shipping efficiency.
-* **[Cross-Border-DTC-Inventory-Governance-Console](https://github.com/HyVoid/Cross-Border-DTC-Inventory-Governance-Console)** — What is the real purchasing demand after removing pre-order liabilities and expected returns? — Reconstruct true demand signals by isolating pre-order obligations and return behavior from raw sales data.
-* **[inventory-allocation-fulfillment-excel](https://github.com/HyVoid/inventory-allocation-fulfillment-excel)** — Can each customer order actually be delivered on time given physical stock, reservations, in-transit containers, and open POs across all our locations? — Calculate available-to-promise quantities and net procurement requirements by reconciling physical stock, order reservations, in-transit inventory, and open purchase orders across multiple locations.
+* **Questions & workflow fit:** [Ask about bulk receiving and unit conversion, SKU master mapping, store transfers, POS sales, warehouse balances, shrinkage/merma, cycle-count variances, COGS valuation, or replenishment alerts](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+* **Ideas & improvements:** [Suggest additional movement types, production conversion rules, shrinkage categories, location-level controls, or inventory reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+* **Report a bug or technical issue:** [Open the Retail-and-Maquila-Inventory-Ledger issue form](https://github.com/HyVoid/Retail-and-Maquila-Inventory-Ledger/issues/new?template=bug-report.yml) *(include the smallest reproducible example, Excel version, affected worksheet and input field, expected vs. actual result, and specify whether the issue occurred in the browser demo or Excel workbook)*
+* **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-Follow my GitHub profile and visit our [Website](https://www.theseusworkshop.com/) for upcoming product launches.
+*Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish customer receipts, customer identities, employee details, private store addresses, supplier account information, confidential product costs, or raw production exports in public GitHub issues or discussions. Use synthetic SKU codes, store IDs, quantities, and unit costs. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—use synthetic data whenever uncertain.*
+
+---
+
+## About Theseus Workshop
+
+**Practical industry frameworks, simplified into everyday Excel tools.**
+
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+
+* **Get this tool:** [Retail & Maquila Inventory Ledger Excel Workbook](https://www.theseusworkshop.com/l/zllojx?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=multistore-retail-maquila-inventory)
+* **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+
+### Companion Tools
+
+If your multi-store retail or maquila workflow connects to cross-node stock audits, reorder-point forecasting, multi-warehouse order allocation, or SKU assortment diagnostics, these adjacent tools cover related inventory decisions:
+
+* [**MULTI-NODE-INVENTORY-RECONCILIATION**](https://github.com/HyVoid/MULTI-NODE-INVENTORY-RECONCILIATION) — Reconciles inventory records across multiple operating nodes to pinpoint why locations disagree on stock positions.
+* [**inventory-planning-reorder-point-excel**](https://github.com/HyVoid/inventory-planning-reorder-point-excel) — Forecasts replenishment needs by combining demand trends, lead-time risk, MOQ purchasing recommendations, and working-capital exposure.
+* [**inventory-allocation-fulfillment-excel**](https://github.com/HyVoid/inventory-allocation-fulfillment-excel) — Reconciles physical stock, order reservations, in-transit containers, and open POs across multiple locations to evaluate OTIF delivery feasibility and net procurement needs.
+* [**Retail-SKU-Concentration-Assortment-Diagnostic-Console**](https://github.com/HyVoid/Retail-SKU-Concentration-Assortment-Diagnostic-Console) — Identifies SKU concentration risk and assortment efficiency across retail product catalogs.
+* [**Cross-Border-DTC-Inventory-Governance-Console**](https://github.com/HyVoid/Cross-Border-DTC-Inventory-Governance-Console) — Reconstructs true purchasing demand by isolating pre-order obligations and expected returns from raw sales data.
 
 ---
 
 ## License
 
-This software project and accompanying documentation are released under the **Apache License 2.0**. You are free to use, modify, and distribute this toolkit in accordance with the terms of the Apache 2.0 open-source license.
+The files in this repository are licensed under the **Apache License 2.0**.
+
+See the [LICENSE](LICENSE) file for the complete license terms. You are free to use, modify, and distribute repository materials covered by this license in accordance with its terms. If packaged Excel deliverables downloaded via external store listings specify additional or separate terms, refer to the license documentation included with that package.
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your multi-store inventory planning clearer, smoother, and more rewarding.
