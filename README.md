@@ -214,7 +214,7 @@ Management Dashboard UI
 
 ### Browser Trial Architecture vs. Excel Workbook
 
-The GitHub Pages trial (`https://hyvoid.github.io/Retail-and-Maquila-Inventory-Ledger/`) provides a client-side interactive demonstration of the event-driven inventory ledger and multi-store KPI view on sample records. It does not replicate the full Excel workbook's master-data tables, dynamic `UNIQUE`/`FILTER`/`TRANSPOSE` store matrix expansion, ongoing POS CSV ingestion, or permanent offline `.xlsx` archiving.
+The GitHub Pages trial (`https://hyvoid.github.io/Multi-Store-Inventory-Ledger/`) provides a client-side interactive demonstration of the event-driven inventory ledger and multi-store KPI view on sample records. It does not replicate the full Excel workbook's master-data tables, dynamic `UNIQUE`/`FILTER`/`TRANSPOSE` store matrix expansion, ongoing POS CSV ingestion, or permanent offline `.xlsx` archiving.
 
 ### Formula Reference (Excel Engine)
 
@@ -245,7 +245,7 @@ This product is maintained and improved through practical use and user feedback.
 
 * **Questions & workflow fit:** [Ask about bulk receiving and unit conversion, SKU master mapping, store transfers, POS sales, warehouse balances, shrinkage/merma, cycle-count variances, COGS valuation, or replenishment alerts](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 * **Ideas & improvements:** [Suggest additional movement types, production conversion rules, shrinkage categories, location-level controls, or inventory reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-* **Report a bug or technical issue:** [Open the Retail-and-Maquila-Inventory-Ledger issue form](https://github.com/HyVoid/Retail-and-Maquila-Inventory-Ledger/issues/new?template=bug-report.yml) *(include the smallest reproducible example, Excel version, affected worksheet and input field, expected vs. actual result, and specify whether the issue occurred in the browser demo or Excel workbook)*
+* **Report a bug or technical issue:** [Open the Retail-and-Maquila-Inventory-Ledger issue form](https://github.com/HyVoid/Multi-Store-Inventory-Ledger/issues/new?template=bug-report.yml) *(include the smallest reproducible example, Excel version, affected worksheet and input field, expected vs. actual result, and specify whether the issue occurred in the browser demo or Excel workbook)*
 * **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish customer receipts, customer identities, employee details, private store addresses, supplier account information, confidential product costs, or raw production exports in public GitHub issues or discussions. Use synthetic SKU codes, store IDs, quantities, and unit costs. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—use synthetic data whenever uncertain.*
