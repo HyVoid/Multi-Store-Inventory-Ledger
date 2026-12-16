@@ -265,7 +265,7 @@ Theseus Workshop turns established business and operational logic into practical
 
 If your multi-store retail or maquila workflow connects to cross-node stock audits, reorder-point forecasting, multi-warehouse order allocation, or SKU assortment diagnostics, these adjacent tools cover related inventory decisions:
 
-* [**MULTI-NODE-INVENTORY-RECONCILIATION**](https://github.com/HyVoid/MULTI-NODE-INVENTORY-RECONCILIATION) — Reconciles inventory records across multiple operating nodes to pinpoint why locations disagree on stock positions.
+* [**multi-node-inventory-reconciliation-abandonded**](https://github.com/HyVoid/multi-node-inventory-reconciliation-abandonded) — Reconciles inventory records across multiple operating nodes to pinpoint why locations disagree on stock positions.
 * [**inventory-planning-reorder-point-excel**](https://github.com/HyVoid/inventory-planning-reorder-point-excel) — Forecasts replenishment needs by combining demand trends, lead-time risk, MOQ purchasing recommendations, and working-capital exposure.
 * [**inventory-allocation-fulfillment-excel**](https://github.com/HyVoid/inventory-allocation-fulfillment-excel) — Reconciles physical stock, order reservations, in-transit containers, and open POs across multiple locations to evaluate OTIF delivery feasibility and net procurement needs.
 * [**Retail-SKU-Concentration-Assortment-Diagnostic-Console**](https://github.com/HyVoid/Retail-SKU-Concentration-Assortment-Diagnostic-Console) — Identifies SKU concentration risk and assortment efficiency across retail product catalogs.
